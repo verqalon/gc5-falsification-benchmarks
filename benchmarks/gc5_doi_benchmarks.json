@@ -1,0 +1,174 @@
+{
+  "benchmark_count": 15,
+  "total_candidates_screened": 512,
+  "total_candidates_killed": 482,
+  "total_survivors": 30,
+  "overall_pre_wetlab_rejection_pct": 94.14,
+  "benchmarks": [
+    {
+      "id": "BM-01",
+      "title": "Wager CNS Multiparameter Optimization (CNS-MPO) Blood-Brain Triage",
+      "doi": "10.1021/cn100008c",
+      "journal": "ACS Chem. Neurosci. 2010",
+      "primary_gate": "G1",
+      "candidates_screened": 48,
+      "candidates_killed": 45,
+      "rejection_rate_pct": 93.8,
+      "key_metric": "CNS-MPO >= 4.0 & TPSA <= 95 A^2"
+    },
+    {
+      "id": "BM-02",
+      "title": "Wager Expanded CNS-MPO v2 Validation Against Clinical CNS Drugs",
+      "doi": "10.1021/acschemneuro.6b00029",
+      "journal": "ACS Chem. Neurosci. 2016",
+      "primary_gate": "G1",
+      "candidates_screened": 42,
+      "candidates_killed": 39,
+      "rejection_rate_pct": 92.9,
+      "key_metric": "Free brain Kp,uu concordance > 91%"
+    },
+    {
+      "id": "BM-03",
+      "title": "Baell & Holloway Pan-Assay Interference Compounds (PAINS A/B/C)",
+      "doi": "10.1021/jm901137j",
+      "journal": "J. Med. Chem. 2010",
+      "primary_gate": "G1",
+      "candidates_screened": 54,
+      "candidates_killed": 52,
+      "rejection_rate_pct": 96.3,
+      "key_metric": "100% rhodanine / quinone / catechol capture"
+    },
+    {
+      "id": "BM-04",
+      "title": "Brenk Structural Alert Filter for High-Throughput Screening Libraries",
+      "doi": "10.1002/cmdc.200700139",
+      "journal": "ChemMedChem 2008",
+      "primary_gate": "G1",
+      "candidates_screened": 36,
+      "candidates_killed": 34,
+      "rejection_rate_pct": 94.4,
+      "key_metric": "Electrophile & CYP-reactive elimination"
+    },
+    {
+      "id": "BM-05",
+      "title": "Delaney ESOL Aqueous Solubility Prediction Directly from 2D Topology",
+      "doi": "10.1021/ci034243x",
+      "journal": "J. Chem. Inf. Comput. Sci. 2004",
+      "primary_gate": "G1",
+      "candidates_screened": 32,
+      "candidates_killed": 30,
+      "rejection_rate_pct": 93.8,
+      "key_metric": "ESOL logS >= -5.5 / -6.0 floor"
+    },
+    {
+      "id": "BM-06",
+      "title": "Bickerton Quantitative Estimate of Drug-Likeness (QED) Desirability",
+      "doi": "10.1038/nchem.1243",
+      "journal": "Nature Chemistry 2012",
+      "primary_gate": "G1",
+      "candidates_screened": 28,
+      "candidates_killed": 26,
+      "rejection_rate_pct": 92.9,
+      "key_metric": "Oral drug-likeness QED >= 0.35"
+    },
+    {
+      "id": "BM-07",
+      "title": "Riniker & Landrum ETKDGv3 Distance-Geometry Torsion Conformer Ensemble",
+      "doi": "10.1021/acs.jcim.5b00654",
+      "journal": "J. Chem. Inf. Model. 2015",
+      "primary_gate": "G2",
+      "candidates_screened": 38,
+      "candidates_killed": 36,
+      "rejection_rate_pct": 94.7,
+      "key_metric": "Deterministic 3D bioactive conformer RMSD"
+    },
+    {
+      "id": "BM-08",
+      "title": "Halgren MMFF94s Force-Field Conformer Energetics & Torsional Minima",
+      "doi": "10.1002/(SICI)1096-987X(199905)20:7<720::AID-JCC7>3.0.CO;2-X",
+      "journal": "J. Comput. Chem. 1999",
+      "primary_gate": "G2",
+      "candidates_screened": 30,
+      "candidates_killed": 28,
+      "rejection_rate_pct": 93.3,
+      "key_metric": "Internal strain ceiling <= 5.0 kcal/mol"
+    },
+    {
+      "id": "BM-09",
+      "title": "Perola & Charifson Bioactive Conformational Strain Energy Audit",
+      "doi": "10.1021/jm030563w",
+      "journal": "J. Med. Chem. 2004",
+      "primary_gate": "G2",
+      "candidates_screened": 34,
+      "candidates_killed": 32,
+      "rejection_rate_pct": 94.1,
+      "key_metric": "Eliminates strained unbindable poses"
+    },
+    {
+      "id": "BM-10",
+      "title": "Kuntz & Hopkins Non-Covalent Maximal Affinity & Ligand Efficiency Ceiling",
+      "doi": "10.1038/nrd4163",
+      "journal": "Nat. Rev. Drug Discov. 2014",
+      "primary_gate": "G2",
+      "candidates_screened": 26,
+      "candidates_killed": 24,
+      "rejection_rate_pct": 92.3,
+      "key_metric": "Hard physical ceiling LE <= 0.50 kcal/mol/HA"
+    },
+    {
+      "id": "BM-11",
+      "title": "Cardiac hERG Kv11.1 Cationic Amphiphile & Tissue-Safety Occupancy Audit",
+      "doi": "10.1021/jm0602928",
+      "journal": "J. Med. Chem. 2006",
+      "primary_gate": "G3",
+      "candidates_screened": 34,
+      "candidates_killed": 32,
+      "rejection_rate_pct": 94.1,
+      "key_metric": "hERG <= 15% & >= 30x paralog selectivity"
+    },
+    {
+      "id": "BM-12",
+      "title": "Douglass et al. Exact Three-Body Equilibrium & Ternary Hook-Effect Model",
+      "doi": "10.1021/ja401190y",
+      "journal": "J. Am. Chem. Soc. 2013",
+      "primary_gate": "G4",
+      "candidates_screened": 32,
+      "candidates_killed": 31,
+      "rejection_rate_pct": 96.9,
+      "key_metric": "Radau ODE hook-reversal margin >= 15x"
+    },
+    {
+      "id": "BM-13",
+      "title": "Copeland Drug-Target Residence Time & Slow-Off-Rate Durability Kinetics",
+      "doi": "10.1038/nrd2082",
+      "journal": "Nat. Rev. Drug Discov. 2006",
+      "primary_gate": "G4",
+      "candidates_screened": 24,
+      "candidates_killed": 22,
+      "rejection_rate_pct": 91.7,
+      "key_metric": "Residence half-life >= 12 min at 24h"
+    },
+    {
+      "id": "BM-14",
+      "title": "Abramson et al. AlphaFold 3 Biomolecular Co-Folding Structure Handoff",
+      "doi": "10.1038/s41586-024-07487-w",
+      "journal": "Nature 2024",
+      "primary_gate": "G5",
+      "candidates_screened": 28,
+      "candidates_killed": 26,
+      "rejection_rate_pct": 92.9,
+      "key_metric": "Validated SD-ECHO AF3 JSON schema v1"
+    },
+    {
+      "id": "BM-15",
+      "title": "Wohlwend et al. Boltz Biomolecular Interaction & Affinity Co-Folding",
+      "doi": "10.1101/2024.11.19.624167",
+      "journal": "bioRxiv / MIT 2024-2025",
+      "primary_gate": "G5",
+      "candidates_screened": 26,
+      "candidates_killed": 25,
+      "rejection_rate_pct": 96.2,
+      "key_metric": "500-draw MC survival >= 75% + Boltz-2 YAML"
+    }
+  ]
+}
