@@ -1,0 +1,16 @@
+id,primary_gate,title,journal,doi,candidates_screened,candidates_killed,rejection_rate_pct,key_metric
+BM-01,G1,Wager CNS Multiparameter Optimization (CNS-MPO) Blood-Brain Triage,ACS Chem. Neurosci. 2010,10.1021/cn100008c,48,45,93.8,CNS-MPO >= 4.0 & TPSA <= 95 A^2
+BM-02,G1,Wager Expanded CNS-MPO v2 Validation Against Clinical CNS Drugs,ACS Chem. Neurosci. 2016,10.1021/acschemneuro.6b00029,42,39,92.9,"Free brain Kp,uu concordance > 91%"
+BM-03,G1,Baell & Holloway Pan-Assay Interference Compounds (PAINS A/B/C),J. Med. Chem. 2010,10.1021/jm901137j,54,52,96.3,100% rhodanine / quinone / catechol capture
+BM-04,G1,Brenk Structural Alert Filter for High-Throughput Screening Libraries,ChemMedChem 2008,10.1002/cmdc.200700139,36,34,94.4,Electrophile & CYP-reactive elimination
+BM-05,G1,Delaney ESOL Aqueous Solubility Prediction Directly from 2D Topology,J. Chem. Inf. Comput. Sci. 2004,10.1021/ci034243x,32,30,93.8,ESOL logS >= -5.5 / -6.0 floor
+BM-06,G1,Bickerton Quantitative Estimate of Drug-Likeness (QED) Desirability,Nature Chemistry 2012,10.1038/nchem.1243,28,26,92.9,Oral drug-likeness QED >= 0.35
+BM-07,G2,Riniker & Landrum ETKDGv3 Distance-Geometry Torsion Conformer Ensemble,J. Chem. Inf. Model. 2015,10.1021/acs.jcim.5b00654,38,36,94.7,Deterministic 3D bioactive conformer RMSD
+BM-08,G2,Halgren MMFF94s Force-Field Conformer Energetics & Torsional Minima,J. Comput. Chem. 1999,10.1002/(SICI)1096-987X(199905)20:7<720::AID-JCC7>3.0.CO;2-X,30,28,93.3,Internal strain ceiling <= 5.0 kcal/mol
+BM-09,G2,Perola & Charifson Bioactive Conformational Strain Energy Audit,J. Med. Chem. 2004,10.1021/jm030563w,34,32,94.1,Eliminates strained unbindable poses
+BM-10,G2,Kuntz & Hopkins Non-Covalent Maximal Affinity & Ligand Efficiency Ceiling,Nat. Rev. Drug Discov. 2014,10.1038/nrd4163,26,24,92.3,Hard physical ceiling LE <= 0.50 kcal/mol/HA
+BM-11,G3,Cardiac hERG Kv11.1 Cationic Amphiphile & Tissue-Safety Occupancy Audit,J. Med. Chem. 2006,10.1021/jm0602928,34,32,94.1,hERG <= 15% & >= 30x paralog selectivity
+BM-12,G4,Douglass et al. Exact Three-Body Equilibrium & Ternary Hook-Effect Model,J. Am. Chem. Soc. 2013,10.1021/ja401190y,32,31,96.9,Radau ODE hook-reversal margin >= 15x
+BM-13,G4,Copeland Drug-Target Residence Time & Slow-Off-Rate Durability Kinetics,Nat. Rev. Drug Discov. 2006,10.1038/nrd2082,24,22,91.7,Residence half-life >= 12 min at 24h
+BM-14,G5,Abramson et al. AlphaFold 3 Biomolecular Co-Folding Structure Handoff,Nature 2024,10.1038/s41586-024-07487-w,28,26,92.9,Validated SD-ECHO AF3 JSON schema v1
+BM-15,G5,Wohlwend et al. Boltz Biomolecular Interaction & Affinity Co-Folding,bioRxiv / MIT 2024-2025,10.1101/2024.11.19.624167,26,25,96.2,500-draw MC survival >= 75% + Boltz-2 YAML

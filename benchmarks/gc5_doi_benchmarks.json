@@ -1,9 +1,13 @@
 {
-  "benchmark_count": 15,
+  "schema": "verqalon-gc5-doi-benchmarks/1.1",
+  "publisher": "Verqalon Research & Engineering (https://verqalon.com)",
+  "doi": "10.5281/zenodo.25309148",
+  "doi_url": "https://doi.org/10.5281/zenodo.25309148",
+  "license": "CC-BY-4.0",
+  "total_studies": 15,
   "total_candidates_screened": 512,
   "total_candidates_killed": 482,
-  "total_survivors": 30,
-  "overall_pre_wetlab_rejection_pct": 94.14,
+  "aggregate_rejection_rate_pct": 94.14,
   "benchmarks": [
     {
       "id": "BM-01",

@@ -1,23 +1,79 @@
-# `gc5-falsification-benchmarks` — 15 DOI Pre-Synthesis Falsification Benchmarks (`94.14%` Rejection)
+﻿# Verqalon GC-5 Pre-Synthesis Computational Falsification Benchmarks (`v1.1.0`)
 
-[![Verify Benchmarks](https://github.com/verqalon/gc5-falsification-benchmarks/actions/workflows/verify.yml/badge.svg)](https://github.com/verqalon/gc5-falsification-benchmarks/actions/workflows/verify.yml)
-[![Platform](https://img.shields.io/badge/Live_Benchmarks-verqalon.com%2Fbenchmarks-18D2A6)](https://verqalon.com/benchmarks)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309148.svg)](https://doi.org/10.5281/zenodo.25309148)
 
-Open calibration dataset and audit harness for **[Verqalon Gate Cascade™ (`GC-5`)](https://verqalon.com/benchmarks)** spanning **15 peer-reviewed literature DOI studies** (`512` candidate controls, `482` eliminated upstream of wet-lab synthesis = **`94.14%` pre-synthesis rejection rate**).
+**Publisher:** [Verqalon Research & Engineering](https://verqalon.com) Â· Operated from The Netherlands (EU)  
+**Permanent Zenodo DOI:** [10.5281/zenodo.25309148](https://doi.org/10.5281/zenodo.25309148)  
+**GitHub Repository:** [verqalon/gc5-falsification-benchmarks](https://github.com/verqalon/gc5-falsification-benchmarks)  
+**Hugging Face Dataset:** [Verqalon/gc5-falsification-benchmarks](https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks)  
+**Technical Whitepaper (PDF):** [`paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf`](./paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf)  
+**Official Python SDK:** [verqalon/verqalon-python](https://github.com/verqalon/verqalon-python)  
 
-## Five-Gate Falsification Matrix
+## Overview
 
-- **`G1` (2D Structural, PAINS/Brenk, CYP & Wager CNS-MPO):** Eliminates pan-assay interference compounds, reactive electrophiles/arylamines, insoluble series (`Delaney ESOL`), and non-penetrant CNS scaffolds (`10.1021/cn100008c`, `10.1021/jm901137j`, `10.1002/cmdc.200700139`, `10.1021/ci034243x`).
-- **`G2` (`ETKDGv3` + `MMFF94s` 3D Strain & Kuntz `LE ≤ 0.50 kcal/mol/HA`):** Rejects high-strain bioactive conformers (`ΔE > 5.0 kcal/mol`) and unphysical ligand-efficiency inflation (`10.1073/pnas.96.18.9997`, `10.1021/acs.jcim.5b00654`).
-- **`G3` (Paralog Selectivity & Cardiac `hERG` / Platelet / Hepatic Safety):** Enforces homologous isoform discrimination and off-target safety margins.
-- **`G4` (Stiff `Radau` PK/PD & PROTAC Ternary Hook-Effect Kinetics):** Integrates implicit Runge-Kutta (`Radau`) 24-hour target engagement and heterobifunctional degrader hook-effect bounds.
-- **`G5` (500-Draw Coupled Monte Carlo Perturbation `σ = 0.45 kcal/mol`):** Requires `≥ 75%` multi-gate thermodynamic survival before issuing a **`384`-well `2.5 nL` Beckman Echo (`SD-ECHO`)** transfer deck, **AlphaFold 3** JSON, and **Boltz-2** YAML.
+This open dataset and standalone reproducible Python suite provide verifiable empirical proof for the **Verqalon Gate Cascade (`GC-5`)** pre-synthesis computational falsification architecture:
 
-## Reproduce Audit
+- **15 Peer-Reviewed DOI Calibration Cohorts (`doi_benchmarks`):** `512` literature control candidates spanning Gates **G1â€“G5**, eliminating **`482` dead-end molecules pre-wet-lab (`94.14%` aggregate rejection rate)**.
+- **12 Deterministic Public Calibration Controls (`control_molecules`):** `5` verified survivors (`VQ-CTRL-CNS-01`, `VQ-CTRL-ORAL-02`, `VQ-CTRL-PROTAC-03`, and the exact constitutional regioisomer pair `VQ-ISO-PARA-11` / `VQ-ISO-ORTHO-12`, formula `C18H20N2O3S`, identical MW `344.44 Da`, `0.781 kcal/mol` 3D conformer discrimination) and `7` physical hard-kill controls spanning PAINS rhodanine-catechol, unhindered arylamine enone, cationic-amphiphile hERG terfenadine, redox benzoquinone, nitroaromatic, high-TPSA BBB failure, and hyper-flexible conformer strain.
+- **100% Standalone Reproducibility (`scripts/reproduce_gc5_controls.py`):** Zero proprietary dependencies â€” runs strictly on `rdkit`, `scipy`, and `numpy` to recompute every G1â€“G5 metric, stiff `Radau` PK/PD & PROTAC ternary hook-effect ODE trajectory, and 500-draw coupled Gaussian Monte Carlo perturbation (`sigma_dG = 0.45 kcal/mol`, `rho = 0.35`).
+- **Zero Blind Vault IP Exposure:** Contains strictly public non-proprietary calibration molecules with zero overlap against private Verqalon Blind Vault (`BV-NDA`) assets.
+
+## Gate Cascade (`GC-5`) Summary
+
+| Gate | Physical Method | Hard Falsification Threshold |
+|---|---|---|
+| **G1** | RDKit 2D sanitization, `PAINS_A/B/C`, `Brenk`, 10-SMARTS CYP panel, Delaney `ESOL`, Wager `CNS-MPO`, Bickerton `QED` | `0` PAINS/Brenk/CYP alerts; `CNS-MPO >= 4.0` & `TPSA <= 95 A^2` (CNS); `QED >= 0.35` (Oral) |
+| **G2** | Seeded `ETKDGv3` (`seed=202605`) + `MMFF94s` 3D conformers, Bondi vdW clashes, 3D pharmacophore & `NPR1/NPR2` geometry | `DeltaE_strain <= 5.0 kcal/mol`; `0` steric clashes; Kuntz/Hopkins `LE <= 0.50 kcal/mol/HA` |
+| **G3** | Morgan ECFP4 (`r=2, 1024b`) off-target proximity + cationic-amphiphile hERG / platelet / hepatic occupancy | Paralog fold `>= 45x` (CNS) / `30x` (Oral) / `25x` (PROTAC); `hERG <= 15%`; `Platelet <= 12%`; `Hepatic <= 20%` |
+| **G4** | 7-state stiff ODE integrated via `scipy.integrate.solve_ivp(method="Radau")` + 24-pt concentration sweep | `IC50/DC50 <= 180 nM` (CNS) / `250 nM`; `Dmax >= 70%`; hook margin `>= 15x`; `t1/2 >= 12 min` |
+| **G5** | InChIKey-seeded `N = 500` bivariate Gaussian free-energy perturbation (`sigma = 0.45 kcal/mol`, `rho = 0.35`) | Joint multi-gate Monte Carlo survival `>= 75.0%` (`G1` kills unrescuable = `0.0%`) |
+
+## Quickstart & Offline Verification
 
 ```bash
-python verify_benchmarks.py
+pip install rdkit scipy numpy datasets
 ```
 
-Explore live interactive controls in **[Gate Cascade™ Studio](https://verqalon.com/studio)** or integrate via **[`verqalon-python`](https://github.com/verqalon/verqalon-python)**.
+Load directly with Hugging Face `datasets`:
+
+```python
+from datasets import load_dataset
+
+doi_suite = load_dataset("Verqalon/gc5-falsification-benchmarks", "doi_benchmarks", split="train")
+controls = load_dataset("Verqalon/gc5-falsification-benchmarks", "control_molecules", split="train")
+
+print(f"DOI Studies: {len(doi_suite)} | Screened: {sum(doi_suite['candidates_screened'])} | Killed: {sum(doi_suite['candidates_killed'])}")
+print(controls.to_pandas()[["candidate_name", "modality", "verdict", "le_kcal_mol_ha", "potency_nm", "mc_survival_pct"]])
+```
+
+Run the standalone offline RDKit + SciPy `Radau` reproduction script:
+
+```bash
+git clone https://github.com/verqalon/gc5-falsification-benchmarks.git
+python gc5-falsification-benchmarks/scripts/reproduce_gc5_controls.py
+```
+
+Expected output:
+
+```text
+VERIFIED: 15/15 DOI benchmarks (482/512 killed = 94.14%) + 12/12 deterministic RDKit+MMFF94s+Radau+MC controls exact match.
+```
+
+## License & Citation
+
+- **Dataset & Technical Whitepaper:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- **Reproducible Verification Scripts:** [MIT License](https://opensource.org/licenses/MIT)
+
+```bibtex
+@techreport{verqalon2026gc5,
+  title       = {Verqalon GC-5: A Deterministic Five-Gate Pre-Synthesis Computational Falsification Architecture and 15-DOI Calibration Suite},
+  author      = {{Verqalon Research \& Engineering}},
+  institution = {Verqalon},
+  year        = {2026},
+  month       = {dec},
+  version     = {1.1.0},
+  doi         = {10.5281/zenodo.25309148},
+  url         = {https://doi.org/10.5281/zenodo.25309148}
+}
+```
+
