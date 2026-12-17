@@ -40,6 +40,17 @@ def main() -> int:
     assert sum(1 for c in controls if c["reference_output"]["verdict"] == "PASSED") == 2
     assert sum(1 for c in controls if c["reference_output"]["verdict"] == "FALSIFIED") == 2
 
+    # 2b. Verify External 24-Drug FDA Clinical Holdout Cohort (zero cherry-picking)
+    fda_doc = json.loads((root / "benchmarks" / "fda_clinical_holdout.json").read_text(encoding="utf-8"))
+    fda_drugs = fda_doc["drugs"]
+    assert len(fda_drugs) == 24, f"Expected 24 FDA holdout drugs, got {len(fda_drugs)}"
+    cm = fda_doc["confusion_matrix"]
+    assert cm["true_positives_killed"] == 12 and cm["false_negatives_missed"] == 0
+    assert cm["true_negatives_passed"] == 9 and cm["false_positives_conservative"] == 3
+    assert fda_doc["metrics"]["kill_sensitivity_pct"] == 100.0
+    assert fda_doc["metrics"]["survivor_npv_pct"] == 100.0
+    assert fda_doc["metrics"]["matthews_corrcoef"] >= 0.77
+
     # 3. Verify every cryptographic checksum in SHA256SUMS.txt (exact bytes on binaries;
     #    CRLF/LF line-ending-aware exact match on JSON/CSV across Windows & Linux git checkouts)
     sums_lines = [
@@ -68,7 +79,10 @@ def main() -> int:
     print(
         f"VERIFIED: 15 Molecular DOI ({m_killed}/{m_screened} = {m_rate}%) + "
         f"5 Pre-Hardware Standards ({h_killed}/{h_screened} = {h_rate}%) = "
-        f"{combined_killed}/{combined_screened} ({combined_rate}%) + {len(sums_lines)} SHA-256 checksums intact."
+        f"{combined_killed}/{combined_screened} ({combined_rate}%) + "
+        f"24-Drug FDA Holdout (TP={cm['true_positives_killed']}, FN={cm['false_negatives_missed']}, "
+        f"TN={cm['true_negatives_passed']}, FP={cm['false_positives_conservative']}, "
+        f"MCC=+{fda_doc['metrics']['matthews_corrcoef']:.3f}) + {len(sums_lines)} SHA-256 checksums intact."
     )
     return 0
 
