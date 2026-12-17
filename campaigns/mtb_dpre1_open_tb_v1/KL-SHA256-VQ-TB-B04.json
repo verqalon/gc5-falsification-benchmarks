@@ -1,0 +1,30 @@
+{
+  "schema": "KL-SHA256/1.0",
+  "issuer": "Verqalon Gate Cascade Engine (GC-5)",
+  "timestamp_utc": "2026-12-17T11:49:04.945718+00:00",
+  "candidate_name": "VQ-TB-B04",
+  "modality": "small_molecule",
+  "canonical_inchikey": "PITNYCXATRVMJU-UHFFFAOYSA-N",
+  "verdict": "PASSED",
+  "failed_gates": [],
+  "failure_modes": [],
+  "summary_metrics": {
+    "mw": 421.35,
+    "clogp": 2.612,
+    "cns_mpo": 4.714,
+    "esol_log_s": -4.229,
+    "delta_e_strain_kcal": 0.648,
+    "le_kcal_mol_ha": 0.436,
+    "min_paralog_selectivity_fold": 166.0,
+    "cardiac_herg_occupancy_pct": 0.6,
+    "potency_nm": 0.62,
+    "dmax_pct": 99.8,
+    "hook_reversal_margin": 5000.0,
+    "mc_survival_pct": 98.8
+  },
+  "cryptographic_attestation": {
+    "algorithm": "HMAC-SHA256",
+    "content_sha256": "5a482909ba4e337d1341a7326136df16ea6a10f36904aa73b8e35adfbaaad833",
+    "hmac_sha256_signature": "e4260e63385f8b7f6b4a8d6fd13a3c3341f12de50f6aae15fdce1e4aae4597e5"
+  }
+}

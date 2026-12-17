@@ -1,0 +1,106 @@
+{
+  "lead_id": "VQ-TB-A09",
+  "complex_pdb_work": "C:\\Users\\jesse\\Desktop\\Verqalon\\publications\\mtb_dpre1_open_campaign\\wetlab_bundle\\VQ-TB-A09_docked_4p8n_fad.pdb",
+  "complex_pdb_artifact": "C:\\Users\\jesse\\.gemini\\antigravity\\brain\\8a85410b-f80c-4cfd-a25f-44424ae64faa\\mtb_dpre1\\VQ-TB-A09_docked_4p8n_fad.pdb",
+  "min_dist_to_cys387_sg_a": 4.32,
+  "cys387_noncovalent_verified": true,
+  "min_dist_to_fad501_a": 3.45,
+  "polar_interactions_le_3_5a": [
+    {
+      "residue": "SER228",
+      "atom": "OG",
+      "lig_elem": "F",
+      "dist_a": 3.21
+    },
+    {
+      "residue": "ASN385",
+      "atom": "ND2",
+      "lig_elem": "F",
+      "dist_a": 3.25
+    },
+    {
+      "residue": "HIE132",
+      "atom": "NE2",
+      "lig_elem": "F",
+      "dist_a": 3.29
+    },
+    {
+      "residue": "LYS134",
+      "atom": "NZ",
+      "lig_elem": "O",
+      "dist_a": 3.37
+    },
+    {
+      "residue": "FAD501",
+      "atom": "O4",
+      "lig_elem": "F",
+      "dist_a": 3.45
+    }
+  ],
+  "pocket_contacts_le_4_0a": [
+    {
+      "residue": "VAL365",
+      "min_dist_a": 3.0
+    },
+    {
+      "residue": "SER228",
+      "min_dist_a": 3.21
+    },
+    {
+      "residue": "HIE132",
+      "min_dist_a": 3.24
+    },
+    {
+      "residue": "ASN385",
+      "min_dist_a": 3.25
+    },
+    {
+      "residue": "SER246",
+      "min_dist_a": 3.3
+    },
+    {
+      "residue": "LYS134",
+      "min_dist_a": 3.37
+    },
+    {
+      "residue": "PRO316",
+      "min_dist_a": 3.45
+    },
+    {
+      "residue": "FAD501",
+      "min_dist_a": 3.45
+    },
+    {
+      "residue": "ALA244",
+      "min_dist_a": 3.5
+    },
+    {
+      "residue": "LEU317",
+      "min_dist_a": 3.74
+    },
+    {
+      "residue": "TYR314",
+      "min_dist_a": 3.76
+    },
+    {
+      "residue": "GLY133",
+      "min_dist_a": 3.81
+    },
+    {
+      "residue": "LYS367",
+      "min_dist_a": 3.81
+    },
+    {
+      "residue": "PHE313",
+      "min_dist_a": 3.88
+    },
+    {
+      "residue": "TRP230",
+      "min_dist_a": 3.9
+    },
+    {
+      "residue": "GLN336",
+      "min_dist_a": 3.97
+    }
+  ]
+}
