@@ -77,15 +77,13 @@ Inspect the live 3D bound complex directly in the **[Biomolecular Structure View
 
 ---
 
-## 5. Retrosynthesis, Experimental Precedents & Curved-Arrow Mechanism
-
-![VQ-TB-A09 Final Amide Coupling Curved-Arrow Mechanism (ElectronGraph Verified)](./vq_tb_a09_amide_coupling_step1.png)
+## 5. Retrosynthesis & Attested Experimental Precedents
 
 - **`VQ-TB-D01` (`Dock = -10.38 kcal/mol`, Achiral `SA = 2.85`, 3 Steps):**
   - **Attested ORD/USPTO Precedent (`precedent_lookup.py --api all`):** Retrieved **9 verified ORD records (`5` matched archetypes)** for 3,4-dihydrocarbostyril 5-phenol epoxide opening in `i-PrOH` / `EtOH` (`4â€“6 h`; citations: **`US04824840`**, **`US04734416`**, **`US06506901B2`**, **`US06451814B1`**, **`US05254595`**).
   - **Key Step:** Base-mediated epoxide ring-opening of commercial `1-(5-fluoropyridin-2-yl)-1-oxa-6-azaspiro[2.5]octane` by `7-fluoro-5-hydroxy-3,4-dihydroquinolin-2(1H)-one` (achiral â€” zero stereocenter separation needed vs. Quabodepistat!).
 - **`VQ-TB-A09` (`Dock = -9.64 kcal/mol`, Bound Strain `0.11 kcal/mol`, `SA = 2.93`, 3 Steps):**
-  - **Novelty Confirmed:** `0` exact ORD/Patent matches for this fluorinated pyridylmethyl oxetanyl 1,4-azaindole (`max Tanimoto = 0.21` vs. ChEMBL3804751); proposed 3-step route adapts attested 1,4-azaindole-3-carboxamide chemistry (`TBA-7371` class, Shirude et al., *J. Med. Chem.* 2013, `10.1021/jm401382v`): (1) `N1`-alkylation of commercial methyl 6-methyl-1H-pyrrolo[3,2-b]pyridine-3-carboxylate with `2-(bromomethyl)-3-fluoro-5-(trifluoromethyl)pyridine` (`Cs2CO3`, DMF), (2) ester saponification (`LiOH`), and (3) `HATU/DIPEA` or acyl-chloride coupling with `oxetan-3-amine` (Step 1 nucleophilic addition verified above by `ElectronGraph`, `0` clearance violations).
+  - **Novelty Confirmed:** `0` exact ORD/Patent matches for this fluorinated pyridylmethyl oxetanyl 1,4-azaindole (`max Tanimoto = 0.21` vs. ChEMBL3804751); proposed 3-step route adapts attested 1,4-azaindole-3-carboxamide chemistry (`TBA-7371` class, Shirude et al., *J. Med. Chem.* 2013, `10.1021/jm401382v`): (1) `N1`-alkylation of commercial methyl 6-methyl-1H-pyrrolo[3,2-b]pyridine-3-carboxylate with `2-(bromomethyl)-3-fluoro-5-(trifluoromethyl)pyridine` (`Cs2CO3`, DMF), (2) ester saponification (`LiOH`), and (3) `HATU/DIPEA` or acyl-chloride nucleophilic acyl substitution with `oxetan-3-amine` (elementary step verified by `ElectronGraph` valence/charge balance).
 
 ---
 
