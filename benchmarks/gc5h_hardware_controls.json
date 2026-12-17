@@ -1,0 +1,152 @@
+{
+  "engine": "GC-5H/1.0",
+  "controls": [
+    {
+      "id": "hw_cryo_invar_survivor",
+      "label": "Invar-36 Cryo Flexure Stage (Survivor)",
+      "expected": "SURVIVOR",
+      "params": {
+        "design_name": "VQ-HW-CRYO-01",
+        "material": "invar_36",
+        "mating_substrate": "fused_silica",
+        "process": "wire_edm_5axis",
+        "span_mm": 38.0,
+        "web_thickness_mm": 2.6,
+        "width_mm": 18.0,
+        "fillet_radius_mm": 2.2,
+        "applied_load_n": 12.0,
+        "delta_temp_k": 296.0,
+        "tolerance_um": 1.5,
+        "max_drift_um": 12.0,
+        "min_freq_hz": 220.0
+      },
+      "reference_output": {
+        "verdict": "PASSED",
+        "failed_gates": [],
+        "spec_sha256": "8518356bb18269fcecc476f18b95f46ec697ffb991247ea02eb519796e61d47d",
+        "fillet_kt": 1.924,
+        "thermal_drift_um": 7.311,
+        "von_mises_mpa": 48.4,
+        "yield_safety_factor": 5.7,
+        "buckling_safety_factor": 529.32,
+        "goodman_fatigue_sf": 4.78,
+        "fundamental_freq_hz": 527.88,
+        "peak_shock_deflection_um": 111.15,
+        "mc_survival_pct": 100.0
+      }
+    },
+    {
+      "id": "hw_ti_bracket_survivor",
+      "label": "Ti-6Al-4V Aerospace Actuator (Survivor)",
+      "expected": "SURVIVOR",
+      "params": {
+        "design_name": "VQ-HW-AERO-02",
+        "material": "ti_6al_4v",
+        "mating_substrate": "ti_6al_4v",
+        "process": "cnc_5axis",
+        "span_mm": 48.0,
+        "web_thickness_mm": 4.4,
+        "width_mm": 24.0,
+        "fillet_radius_mm": 3.5,
+        "applied_load_n": 115.0,
+        "delta_temp_k": 140.0,
+        "tolerance_um": 5.0,
+        "max_drift_um": 15.0,
+        "min_freq_hz": 300.0
+      },
+      "reference_output": {
+        "verdict": "PASSED",
+        "failed_gates": [],
+        "spec_sha256": "54d60ebcba5e96171156910a8e1aaa282ff244b7092194fb1da0a9444508dd96",
+        "fillet_kt": 1.953,
+        "thermal_drift_um": 0.0,
+        "von_mises_mpa": 139.24,
+        "yield_safety_factor": 6.32,
+        "buckling_safety_factor": 180.55,
+        "goodman_fatigue_sf": 5.41,
+        "fundamental_freq_hz": 807.12,
+        "peak_shock_deflection_um": 338.28,
+        "mc_survival_pct": 100.0
+      }
+    },
+    {
+      "id": "hw_kill_al_cte_drift",
+      "label": "Al-6061 Cryo Mirror Mount (CTE Kill)",
+      "expected": "KILL",
+      "params": {
+        "design_name": "VQ-HW-KILL-CTE-03",
+        "material": "al_6061_t6",
+        "mating_substrate": "zerodur",
+        "process": "cnc_5axis",
+        "span_mm": 68.0,
+        "web_thickness_mm": 2.4,
+        "width_mm": 18.0,
+        "fillet_radius_mm": 1.5,
+        "applied_load_n": 25.0,
+        "delta_temp_k": 296.0,
+        "tolerance_um": 4.0,
+        "max_drift_um": 10.0,
+        "min_freq_hz": 180.0
+      },
+      "reference_output": {
+        "verdict": "FALSIFIED",
+        "failed_gates": [
+          "H2",
+          "H3",
+          "H4",
+          "H5"
+        ],
+        "spec_sha256": "70a6a931c2c99daf95aeabbc4f0d3b51cc16dc359b74b09f24850be824d56fa5",
+        "fillet_kt": 2.075,
+        "thermal_drift_um": 474.014,
+        "von_mises_mpa": 376.18,
+        "yield_safety_factor": 0.73,
+        "buckling_safety_factor": 30.49,
+        "goodman_fatigue_sf": 0.59,
+        "fundamental_freq_hz": 142.83,
+        "peak_shock_deflection_um": 3317.71,
+        "mc_survival_pct": 0.0
+      }
+    },
+    {
+      "id": "hw_kill_thin_cantilever",
+      "label": "Thin-Web 316L Cantilever (Yield/DFM Kill)",
+      "expected": "KILL",
+      "params": {
+        "design_name": "VQ-HW-KILL-YIELD-04",
+        "material": "ss_316l",
+        "mating_substrate": "ti_6al_4v",
+        "process": "cnc_5axis",
+        "span_mm": 78.0,
+        "web_thickness_mm": 0.35,
+        "width_mm": 10.0,
+        "fillet_radius_mm": 0.12,
+        "applied_load_n": 42.0,
+        "delta_temp_k": 180.0,
+        "tolerance_um": 12.0,
+        "max_drift_um": 18.0,
+        "min_freq_hz": 250.0
+      },
+      "reference_output": {
+        "verdict": "FALSIFIED",
+        "failed_gates": [
+          "H1",
+          "H2",
+          "H3",
+          "H4",
+          "H5"
+        ],
+        "spec_sha256": "80d51c35d467e9ffd7072194acb1372416a6db525d9aac9ac4cab2855260fa37",
+        "fillet_kt": 2.452,
+        "thermal_drift_um": 103.896,
+        "von_mises_mpa": 39428.62,
+        "yield_safety_factor": 0.01,
+        "buckling_safety_factor": 0.07,
+        "goodman_fatigue_sf": 0.01,
+        "fundamental_freq_hz": 8.43,
+        "peak_shock_deflection_um": 193126.83,
+        "mc_survival_pct": 0.0
+      }
+    }
+  ]
+}

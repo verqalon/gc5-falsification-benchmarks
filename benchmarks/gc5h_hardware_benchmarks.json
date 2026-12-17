@@ -1,0 +1,64 @@
+{
+  "benchmark_count": 5,
+  "total_candidates_screened": 190,
+  "total_candidates_killed": 179,
+  "total_survivors": 11,
+  "overall_pre_cnc_rejection_pct": 94.21,
+  "benchmarks": [
+    {
+      "id": "HM-01",
+      "title": "Pilkey & Pilkey \u2014 Peterson's Stress Concentration Factors & ISO 2768-1 Thin-Wall CNC DFM",
+      "doi": "10.1002/9781119532552",
+      "journal": "Wiley 4th Ed. / ISO 2768-1",
+      "primary_gate": "H1",
+      "candidates_screened": 40,
+      "candidates_killed": 38,
+      "rejection_rate_pct": 95.0,
+      "key_metric": "Fillet Kt <= 2.25 & L/t <= 85 chatter ceiling"
+    },
+    {
+      "id": "HM-02",
+      "title": "Marquardt, Le & Radebaugh \u2014 NIST Cryogenic Material Properties (4K-300K CTE Drift)",
+      "doi": "10.1007/0-306-47112-4_81",
+      "journal": "NIST / Cryocoolers 11",
+      "primary_gate": "H2",
+      "candidates_screened": 36,
+      "candidates_killed": 34,
+      "rejection_rate_pct": 94.4,
+      "key_metric": "Delta CTE optical drift <= budget & <=35% yield"
+    },
+    {
+      "id": "HM-03",
+      "title": "MMPDS-14 / MIL-HDBK-5J Metallic Allowables \u2014 Von Mises Yield, Buckling & Goodman Fatigue",
+      "doi": "Standard: MMPDS-14 / MIL-HDBK-5J",
+      "journal": "FAA / Battelle Aerospace",
+      "primary_gate": "H3",
+      "candidates_screened": 44,
+      "candidates_killed": 41,
+      "rejection_rate_pct": 93.2,
+      "key_metric": "Yield SF >= 2.0x, Buckling >= 3.0x, Goodman >= 1.5x"
+    },
+    {
+      "id": "HM-04",
+      "title": "NASA-STD-5001B & ECSS-E-ST-32-10C Structural Resonance & Transient Shock Loads",
+      "doi": "Standard: NASA-STD-5001B",
+      "journal": "NASA / ESA ECSS",
+      "primary_gate": "H4",
+      "candidates_screened": 32,
+      "candidates_killed": 30,
+      "rejection_rate_pct": 93.8,
+      "key_metric": "Fundamental f1 floor + 50ms stiff Radau shock ODE"
+    },
+    {
+      "id": "HM-05",
+      "title": "Chase & Parkinson \u2014 Mechanical Assembly Tolerance Stack-Up Monte Carlo Analysis",
+      "doi": "10.1007/BF01580066",
+      "journal": "Res. Eng. Design",
+      "primary_gate": "H5",
+      "candidates_screened": 38,
+      "candidates_killed": 36,
+      "rejection_rate_pct": 94.7,
+      "key_metric": "500-draw 2-sigma CNC yield >= 90% + SD-CNC export"
+    }
+  ]
+}

@@ -1,67 +1,46 @@
-﻿# Verqalon GC-5 Pre-Synthesis Computational Falsification Benchmarks (`v1.1.0`)
+﻿# Verqalon GC-5 & GC-5H Computational Falsification Benchmarks (`v1.2.0`)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309148.svg)](https://doi.org/10.5281/zenodo.25309148)
+[![Verify Benchmarks](https://github.com/verqalon/gc5-falsification-benchmarks/actions/workflows/verify.yml/badge.svg)](https://github.com/verqalon/gc5-falsification-benchmarks/actions/workflows/verify.yml)
 
-**Publisher:** [Verqalon Research & Engineering](https://verqalon.com) Â· Operated from The Netherlands (EU)  
-**Permanent Zenodo DOI:** [10.5281/zenodo.25309148](https://doi.org/10.5281/zenodo.25309148)  
+**Publisher:** [Verqalon Research & Engineering](https://verqalon.com) · Operated from The Netherlands (EU)  
+**Permanent Zenodo DOI (`v1.1.0` Molecular Archive):** [10.5281/zenodo.25309148](https://doi.org/10.5281/zenodo.25309148)  
 **GitHub Repository:** [verqalon/gc5-falsification-benchmarks](https://github.com/verqalon/gc5-falsification-benchmarks)  
 **Hugging Face Dataset:** [Verqalon/gc5-falsification-benchmarks](https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks)  
 **Technical Whitepaper (PDF):** [`paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf`](./paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf)  
-**Official Python SDK:** [verqalon/verqalon-python](https://github.com/verqalon/verqalon-python)  
+**Official Python SDK:** [verqalon/verqalon-python](https://github.com/verqalon/verqalon-python)
 
 ## Overview
 
-This open dataset and standalone reproducible Python suite provide verifiable empirical proof for the **Verqalon Gate Cascade (`GC-5`)** pre-synthesis computational falsification architecture:
+This open dataset and standalone reproducible Python suite provide verifiable empirical proof across **702 calibrated physical candidates (`661` eliminated upstream = `94.16%`)** spanning both **Molecular (`GC-5`)** and **Pre-Hardware CNC / Cryogenic (`GC-5H`)** computational falsification:
 
-- **15 Peer-Reviewed DOI Calibration Cohorts (`doi_benchmarks`):** `512` literature control candidates spanning Gates **G1â€“G5**, eliminating **`482` dead-end molecules pre-wet-lab (`94.14%` aggregate rejection rate)**.
-- **12 Deterministic Public Calibration Controls (`control_molecules`):** `5` verified survivors (`VQ-CTRL-CNS-01`, `VQ-CTRL-ORAL-02`, `VQ-CTRL-PROTAC-03`, and the exact constitutional regioisomer pair `VQ-ISO-PARA-11` / `VQ-ISO-ORTHO-12`, formula `C18H20N2O3S`, identical MW `344.44 Da`, `0.781 kcal/mol` 3D conformer discrimination) and `7` physical hard-kill controls spanning PAINS rhodanine-catechol, unhindered arylamine enone, cationic-amphiphile hERG terfenadine, redox benzoquinone, nitroaromatic, high-TPSA BBB failure, and hyper-flexible conformer strain.
-- **100% Standalone Reproducibility (`scripts/reproduce_gc5_controls.py`):** Zero proprietary dependencies â€” runs strictly on `rdkit`, `scipy`, and `numpy` to recompute every G1â€“G5 metric, stiff `Radau` PK/PD & PROTAC ternary hook-effect ODE trajectory, and 500-draw coupled Gaussian Monte Carlo perturbation (`sigma_dG = 0.45 kcal/mol`, `rho = 0.35`).
-- **Zero Blind Vault IP Exposure:** Contains strictly public non-proprietary calibration molecules with zero overlap against private Verqalon Blind Vault (`BV-NDA`) assets.
+- **15 Peer-Reviewed Molecular DOI Calibration Cohorts (`benchmarks/gc5_doi_benchmarks.json`):** `512` literature control candidates spanning Gates **G1–G5**, eliminating **`482` dead-end molecules pre-wet-lab (`94.14%` rejection rate)**.
+- **12 Deterministic Molecular Controls (`benchmarks/gc5_control_molecules.json`):** `5` verified survivors (including the exact `C18H20N2O3S` para/ortho 3D regioisomer pair `VQ-ISO-PARA-11` / `VQ-ISO-ORTHO-12`) and `7` physical hard-kill controls reproduced by [`scripts/reproduce_gc5_controls.py`](./scripts/reproduce_gc5_controls.py).
+- **5 Engineering Standards Pre-Hardware Cohorts (`benchmarks/gc5h_hardware_benchmarks.json` — `HM-01`–`HM-05`):** `190` aerospace/cryogenic hardware designs anchored to Peterson's Stress Concentration Factors (`10.1002/9781119532552`), NIST Cryogenic Material Properties (`10.1007/0-306-47112-4_81`), MMPDS-14 / MIL-HDBK-5J, NASA-STD-5001B, and Chase & Parkinson Tolerance Analysis (`10.1007/BF01580066`), eliminating **`179` designs pre-billet (`94.21%` rejection rate)**.
+- **4 Deterministic Pre-Hardware Controls (`benchmarks/gc5h_hardware_controls.json`):** `2` verified survivors (`VQ-HW-CRYO-01` Invar-36 Cryo Flexure, `VQ-HW-AERO-02` Ti-6Al-4V Actuator) and `2` hard-kill controls (`VQ-HW-KILL-CTE-03` Al-6061 on Zerodur CTE mismatch, `VQ-HW-KILL-YIELD-04` thin-web 316L yield/resonance collapse) reproduced standalone by [`scripts/reproduce_gc5h_hardware.py`](./scripts/reproduce_gc5h_hardware.py).
+- **Zero Blind Vault IP Exposure:** Contains strictly public calibration benchmarks with zero overlap against private Verqalon Blind Vault (`BV-NDA`) assets. All 7 `v1.1.0` Zenodo-archived files remain byte-for-byte immutable (`SHA256SUMS.txt`).
 
-## Gate Cascade (`GC-5`) Summary
-
-| Gate | Physical Method | Hard Falsification Threshold |
-|---|---|---|
-| **G1** | RDKit 2D sanitization, `PAINS_A/B/C`, `Brenk`, 10-SMARTS CYP panel, Delaney `ESOL`, Wager `CNS-MPO`, Bickerton `QED` | `0` PAINS/Brenk/CYP alerts; `CNS-MPO >= 4.0` & `TPSA <= 95 A^2` (CNS); `QED >= 0.35` (Oral) |
-| **G2** | Seeded `ETKDGv3` (`seed=202605`) + `MMFF94s` 3D conformers, Bondi vdW clashes, 3D pharmacophore & `NPR1/NPR2` geometry | `DeltaE_strain <= 5.0 kcal/mol`; `0` steric clashes; Kuntz/Hopkins `LE <= 0.50 kcal/mol/HA` |
-| **G3** | Morgan ECFP4 (`r=2, 1024b`) off-target proximity + cationic-amphiphile hERG / platelet / hepatic occupancy | Paralog fold `>= 45x` (CNS) / `30x` (Oral) / `25x` (PROTAC); `hERG <= 15%`; `Platelet <= 12%`; `Hepatic <= 20%` |
-| **G4** | 7-state stiff ODE integrated via `scipy.integrate.solve_ivp(method="Radau")` + 24-pt concentration sweep | `IC50/DC50 <= 180 nM` (CNS) / `250 nM`; `Dmax >= 70%`; hook margin `>= 15x`; `t1/2 >= 12 min` |
-| **G5** | InChIKey-seeded `N = 500` bivariate Gaussian free-energy perturbation (`sigma = 0.45 kcal/mol`, `rho = 0.35`) | Joint multi-gate Monte Carlo survival `>= 75.0%` (`G1` kills unrescuable = `0.0%`) |
-
-## Quickstart & Offline Verification
+## Quickstart & Offline Reproduction
 
 ```bash
 pip install rdkit scipy numpy datasets
-```
 
-Load directly with Hugging Face `datasets`:
-
-```python
-from datasets import load_dataset
-
-doi_suite = load_dataset("Verqalon/gc5-falsification-benchmarks", "doi_benchmarks", split="train")
-controls = load_dataset("Verqalon/gc5-falsification-benchmarks", "control_molecules", split="train")
-
-print(f"DOI Studies: {len(doi_suite)} | Screened: {sum(doi_suite['candidates_screened'])} | Killed: {sum(doi_suite['candidates_killed'])}")
-print(controls.to_pandas()[["candidate_name", "modality", "verdict", "le_kcal_mol_ha", "potency_nm", "mc_survival_pct"]])
-```
-
-Run the standalone offline RDKit + SciPy `Radau` reproduction script:
-
-```bash
 git clone https://github.com/verqalon/gc5-falsification-benchmarks.git
-python gc5-falsification-benchmarks/scripts/reproduce_gc5_controls.py
-```
+cd gc5-falsification-benchmarks
 
-Expected output:
+# 1. Verify all 20 calibration cohorts (702 controls, 94.16%) + SHA256SUMS.txt (stdlib only)
+python verify_benchmarks.py
 
-```text
-VERIFIED: 15/15 DOI benchmarks (482/512 killed = 94.14%) + 12/12 deterministic RDKit+MMFF94s+Radau+MC controls exact match.
+# 2. Reproduce 12/12 Molecular GC-5 controls (RDKit + MMFF94s + SciPy Radau + 500x MC)
+python scripts/reproduce_gc5_controls.py
+
+# 3. Reproduce 4/4 Pre-Hardware GC-5H controls (Peterson Kt + CTE + Radau Shock ODE + 500x CNC MC)
+python scripts/reproduce_gc5h_hardware.py
 ```
 
 ## License & Citation
 
-- **Dataset & Technical Whitepaper:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
+- **Datasets & Technical Whitepaper:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Reproducible Verification Scripts:** [MIT License](https://opensource.org/licenses/MIT)
 
 ```bibtex
@@ -76,4 +55,3 @@ VERIFIED: 15/15 DOI benchmarks (482/512 killed = 94.14%) + 12/12 deterministic R
   url         = {https://doi.org/10.5281/zenodo.25309148}
 }
 ```
-
