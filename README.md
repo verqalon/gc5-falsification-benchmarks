@@ -1,4 +1,4 @@
-﻿# Verqalon GC-5 & GC-5H Computational Falsification Benchmarks (`v1.2.0`)
+﻿# Verqalon GC-5 & GC-5H Computational Falsification Benchmarks (`v1.2.1`)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309148.svg)](https://doi.org/10.5281/zenodo.25309148)
 [![Verify Benchmarks](https://github.com/verqalon/gc5-falsification-benchmarks/actions/workflows/verify.yml/badge.svg)](https://github.com/verqalon/gc5-falsification-benchmarks/actions/workflows/verify.yml)
@@ -7,7 +7,8 @@
 **Permanent Zenodo DOI (`v1.1.0` Molecular Archive):** [10.5281/zenodo.25309148](https://doi.org/10.5281/zenodo.25309148)  
 **GitHub Repository:** [verqalon/gc5-falsification-benchmarks](https://github.com/verqalon/gc5-falsification-benchmarks)  
 **Hugging Face Dataset:** [Verqalon/gc5-falsification-benchmarks](https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks)  
-**Technical Whitepaper (PDF):** [`paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf`](./paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf)  
+**Molecular Technical Whitepaper (PDF, Zenodo `v1.1.0`):** [`paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf`](./paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf)  
+**Pre-Hardware Technical Whitepaper (PDF, `GC-5H v1.0`):** [`paper/Verqalon_GC5H_PreHardware_Whitepaper_v1.0.pdf`](./paper/Verqalon_GC5H_PreHardware_Whitepaper_v1.0.pdf)  
 **Official Python SDK:** [verqalon/verqalon-python](https://github.com/verqalon/verqalon-python)
 
 ## Overview
