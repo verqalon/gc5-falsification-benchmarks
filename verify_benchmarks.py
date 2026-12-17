@@ -40,7 +40,8 @@ def main() -> int:
     assert sum(1 for c in controls if c["reference_output"]["verdict"] == "PASSED") == 2
     assert sum(1 for c in controls if c["reference_output"]["verdict"] == "FALSIFIED") == 2
 
-    # 3. Verify every cryptographic checksum in SHA256SUMS.txt
+    # 3. Verify every cryptographic checksum in SHA256SUMS.txt (exact bytes on binaries;
+    #    CRLF/LF line-ending-aware exact match on JSON/CSV across Windows & Linux git checkouts)
     sums_lines = [
         ln.strip()
         for ln in (root / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()
@@ -48,10 +49,18 @@ def main() -> int:
     ]
     for ln in sums_lines:
         expected_hash, rel_path = ln.split(None, 1)
-        target = root / rel_path.strip()
-        assert target.exists(), f"Missing checksummed file: {rel_path}"
-        actual_hash = hashlib.sha256(target.read_bytes()).hexdigest()
-        assert actual_hash == expected_hash, f"SHA-256 mismatch on {rel_path}: {actual_hash} != {expected_hash}"
+        rel_clean = rel_path.strip()
+        target = root / rel_clean
+        assert target.exists(), f"Missing checksummed file: {rel_clean}"
+        raw_bytes = target.read_bytes()
+        actual_raw = hashlib.sha256(raw_bytes).hexdigest()
+        if actual_raw == expected_hash:
+            continue
+        if target.suffix.lower() in (".json", ".csv"):
+            crlf_bytes = raw_bytes.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+            if hashlib.sha256(crlf_bytes).hexdigest() == expected_hash:
+                continue
+        raise AssertionError(f"SHA-256 mismatch on {rel_clean}: {actual_raw} != {expected_hash}")
 
     combined_screened = m_screened + h_screened
     combined_killed = m_killed + h_killed
