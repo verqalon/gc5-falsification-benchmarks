@@ -20,6 +20,10 @@ This open dataset and standalone reproducible Python suite provide verifiable em
 - **4 Deterministic Pre-Hardware Controls (`benchmarks/gc5h_hardware_controls.json`):** `2` verified survivors (`VQ-HW-CRYO-01` Invar-36 Cryo Flexure, `VQ-HW-AERO-02` Ti-6Al-4V Actuator) and `2` hard-kill controls (`VQ-HW-KILL-CTE-03` Al-6061 on Zerodur CTE mismatch, `VQ-HW-KILL-YIELD-04` thin-web 316L yield/resonance collapse) reproduced standalone by [`scripts/reproduce_gc5h_hardware.py`](./scripts/reproduce_gc5h_hardware.py).
 - **Zero Blind Vault IP Exposure:** Contains strictly public calibration benchmarks with zero overlap against private Verqalon Blind Vault (`BV-NDA`) assets. All 7 `v1.1.0` Zenodo-archived files remain byte-for-byte immutable (`SHA256SUMS.txt`).
 
+## Pre-Hardware Calibration Figure (`GC-5H`)
+
+![Verqalon GC-5H Cryogenic CTE Drift, Stiff Radau 50 ms Shock Transient, and 500-Draw CNC Stack-Up Yield](./figures/fig4_gc5h_cryo_shock_mc.png)
+
 ## Quickstart & Offline Reproduction
 
 ```bash
