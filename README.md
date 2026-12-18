@@ -1,32 +1,39 @@
-﻿# Verqalon GC-5 & GC-5H Computational Falsification Benchmarks (`v1.3.0`)
+﻿# Verqalon GC-5 & GC-5H Computational Falsification Benchmarks (`v2.1.0`)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309148.svg)](https://doi.org/10.5281/zenodo.25309148)
 [![Verify Benchmarks](https://github.com/verqalon/gc5-falsification-benchmarks/actions/workflows/verify.yml/badge.svg)](https://github.com/verqalon/gc5-falsification-benchmarks/actions/workflows/verify.yml)
 
-**Publisher:** [Verqalon Research & Engineering](https://verqalon.com) · Operated from The Netherlands (EU)  
-**Permanent Zenodo DOI (`v1.1.0` Molecular Archive):** [10.5281/zenodo.25309148](https://doi.org/10.5281/zenodo.25309148)  
+**Founder & Chief Architect:** Jesse Marfo — [Verqalon](https://verqalon.com)  
+**Self-Archived Technical Whitepaper (Zenodo DOI, `v1.1.0`):** [10.5281/zenodo.25309148](https://doi.org/10.5281/zenodo.25309148) *(open archive, not a peer-reviewed journal)*  
 **GitHub Repository:** [verqalon/gc5-falsification-benchmarks](https://github.com/verqalon/gc5-falsification-benchmarks)  
 **Hugging Face Dataset:** [Verqalon/gc5-falsification-benchmarks](https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks)  
-**Molecular Technical Whitepaper (PDF, Zenodo `v1.1.0`):** [`paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf`](./paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf)  
+**Molecular Technical Whitepaper (PDF, `v1.1.0`):** [`paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf`](./paper/Verqalon_GC5_Technical_Whitepaper_v1.1.pdf)  
 **Pre-Hardware Technical Whitepaper (PDF, `GC-5H v1.0`):** [`paper/Verqalon_GC5H_PreHardware_Whitepaper_v1.0.pdf`](./paper/Verqalon_GC5H_PreHardware_Whitepaper_v1.0.pdf)  
-**Official Python SDK:** [verqalon/verqalon-python](https://github.com/verqalon/verqalon-python)
+**Official Python SDK:** [verqalon/verqalon-python](https://github.com/verqalon/verqalon-python) · **Live Benchmarks & Prospective Registry:** [verqalon.com/benchmarks](https://verqalon.com/benchmarks)
 
-## Overview
+## Scientific Scope & Validation Transparency
 
-This open dataset and standalone reproducible Python suite provide verifiable empirical proof across **702 calibrated physical candidates (`661` eliminated upstream = `94.16%`)** spanning both **Molecular (`GC-5`)** and **Pre-Hardware CNC / Cryogenic (`GC-5H`)** computational falsification:
+- **Public `GC-5/1.2` (Ligand-Based Pre-Synthesis Triage, SMILES-only):** Evaluates bare SMILES without a target protein PDB structure. Gates **G1–G2** execute deterministic RDKit 2D/alert triage and seeded `ETKDGv3` + `MMFF94s` 310 K Boltzmann conformer strain physics; Gates **G3–G5** execute ligand-based physicochemical/Tanimoto off-target safety surrogates, stiff SciPy `Radau` compartmental PK/PD envelopes, and 500-draw coupled Gaussian Monte Carlo perturbation (`sigma = 0.45 kcal/mol`). Every JSON payload carries `methodology_scope` (`receptor_pdb_used: false`, `wet_lab_verified: false`).
+- **Structure-Based 3D X-Ray PDB Campaigns:** Target-specific affinity and mutant/paralog selectivity are computed via matched 3D crystal-receptor docking (`AutoDock Vina`), symmetric `OpenMM Amber14` pH 7.4 receptor protonation, strict donor–acceptor `L-BFGS-B` (`MMFF94s+LJ`) complex relaxation, and patent Markush/PubChem/ChEMBL FTO audits (open-science MDR-TB DprE1 `PDB 4P8N` in [`campaigns/`](./campaigns/) plus non-disclosing Blind Vault campaigns `PDB 9GU4`, `8S9A/8B9H`, `7RPZ/9IB5`, `7JXQ/5CNO`).
+- **Pre-Hardware `GC-5H/1.1` (Analytical + 20-DOF 1D Beam FEA Triage):** Evaluates CNC/Wire-EDM DFM (`H1`), linear differential CTE drift (`H2`), Von Mises/Euler/Goodman margins (`H3`), 10-element 20-DOF Euler-Bernoulli consistent-mass Matrix FEA (`scipy.linalg.eigh`) + `50 ms` stiff `Radau` shock ODE (`H4`), and 500-draw ISO-2768 tolerance stack-up (`H5`). Full 3D solid-element FEA (exported via CalculiX `.inp`) and physical CMM/cryogenic qualification remain required prior to production.
+- **Literature-Calibrated Criteria:** The 15 DOI cohorts in `benchmarks/gc5_doi_benchmarks.json` cite established third-party peer-reviewed medicinal chemistry and biophysics criteria used to calibrate `GC-5` rule thresholds across 512 internal controls. They do not constitute independent peer-reviewed clinical validation of Verqalon.
 
-- **15 Peer-Reviewed Molecular DOI Calibration Cohorts (`benchmarks/gc5_doi_benchmarks.json`):** `512` literature control candidates spanning Gates **G1–G5**, eliminating **`482` dead-end molecules pre-wet-lab (`94.14%` rejection rate)**.
-- **12 Deterministic Molecular Controls (`benchmarks/gc5_control_molecules.json`):** `5` verified survivors (including the exact `C18H20N2O3S` para/ortho 3D regioisomer pair `VQ-ISO-PARA-11` / `VQ-ISO-ORTHO-12`) and `7` physical hard-kill controls reproduced by [`scripts/reproduce_gc5_controls.py`](./scripts/reproduce_gc5_controls.py).
-- **5 Engineering Standards Pre-Hardware Cohorts (`benchmarks/gc5h_hardware_benchmarks.json` — `HM-01`–`HM-05`):** `190` aerospace/cryogenic hardware designs anchored to Peterson's Stress Concentration Factors (`10.1002/9781119532552`), NIST Cryogenic Material Properties (`10.1007/0-306-47112-4_81`), MMPDS-14 / MIL-HDBK-5J, NASA-STD-5001B, and Chase & Parkinson Tolerance Analysis (`10.1007/BF01580066`), eliminating **`179` designs pre-billet (`94.21%` rejection rate)**.
-- **4 Deterministic Pre-Hardware Controls (`benchmarks/gc5h_hardware_controls.json`):** `2` verified survivors (`VQ-HW-CRYO-01` Invar-36 Cryo Flexure, `VQ-HW-AERO-02` Ti-6Al-4V Actuator) and `2` hard-kill controls (`VQ-HW-KILL-CTE-03` Al-6061 on Zerodur CTE mismatch, `VQ-HW-KILL-YIELD-04` thin-web 316L yield/resonance collapse) reproduced standalone by [`scripts/reproduce_gc5h_hardware.py`](./scripts/reproduce_gc5h_hardware.py).
-- **External 24-Drug FDA Clinical Holdout Cohort (`benchmarks/fda_clinical_holdout.json`, `data/fda_clinical_holdout.parquet`):** Out-of-sample evaluation of live `GC-5/1.1` (RDKit G1 + 12-conformer `MMFF94s` **310 K Boltzmann ensemble** G2 + hERG/organ safety G3 + stiff `Radau` ODE G4 + 500-draw MC G5) across `12` real FDA-withdrawn/black-box toxicity failures (`Terfenadine`, `Astemizole`, `Cisapride`, `Troglitazone`, `Bromfenac`, `Tolcapone`, `Nefazodone`, `Flutamide`, `Nomifensine`, `Aminoglutethimide`, `Dantrolene`, `Benoxaprofen`) vs. `12` FDA-approved oral & CNS drugs (including `3` transparently retained conservative edge cases: `Lorlatinib`, `Donepezil`, `Ruxolitinib`). Out-of-sample confusion matrix: **`TP = 12, FN = 0, TN = 9, FP = 3`** → **Toxic Kill Sensitivity `100.0%`**, **Approved Specificity `75.0%`**, **Survivor NPV `100.0%`**, **Accuracy `87.5%`**, **Matthews Correlation Coefficient `MCC = +0.775`** — verifiable live via [`scripts/reproduce_fda_holdout.py`](./scripts/reproduce_fda_holdout.py) and [verqalon.com/benchmarks](https://verqalon.com/benchmarks).
-- **Zero Blind Vault IP Exposure:** Contains strictly public calibration benchmarks with zero overlap against private Verqalon Blind Vault (`BV-NDA`) assets. All 7 `v1.1.0` Zenodo-archived files remain byte-for-byte immutable (`SHA256SUMS.txt`, 13 verified hashes).
+## Benchmark & External Prospective Validation Suites
+
+- **15 Literature-Calibrated Molecular Rule Criteria (`benchmarks/gc5_doi_benchmarks.json`):** `512` internal control molecules spanning Gates **G1–G5**, eliminating **`482` pre-synthesis (`94.14%` calibration rejection rate)**.
+- **12 Deterministic Molecular Controls (`benchmarks/gc5_control_molecules.json`):** `5` survivors (including the exact `C18H20N2O3S` para/ortho 3D regioisomer pair `VQ-ISO-PARA-11` / `VQ-ISO-ORTHO-12`) and `7` physical hard-kill controls reproduced standalone by [`scripts/reproduce_gc5_controls.py`](./scripts/reproduce_gc5_controls.py).
+- **5 Engineering Standards Pre-Hardware Cohorts (`benchmarks/gc5h_hardware_benchmarks.json` — `HM-01`–`HM-05`):** `190` aerospace/cryogenic designs anchored to Peterson's Stress Concentration Factors (`10.1002/9781119532552`), NIST Cryogenic Material Properties (`10.1007/0-306-47112-4_81`), MMPDS-14 / MIL-HDBK-5J, NASA-STD-5001B, and Chase & Parkinson Tolerance Analysis (`10.1007/BF01580066`), eliminating **`179` designs pre-billet (`94.21%`)**, plus 4 standalone controls in [`scripts/reproduce_gc5h_hardware.py`](./scripts/reproduce_gc5h_hardware.py).
+- **Retrospective 24-Drug FDA Clinical Holdout (`benchmarks/fda_clinical_holdout.json`, `data/fda_clinical_holdout.parquet`):** Live execution of `GC-5/1.2` across `12` FDA-withdrawn/black-box drugs vs. `12` FDA-approved drugs: **`TP = 12, FN = 0, TN = 9, FP = 3`** (`100.0%` toxic kill sensitivity, `75.0%` approved specificity, `100.0%` Survivor NPV, `87.5%` accuracy, **`MCC = +0.775`**; conservative false positives `Lorlatinib`, `Donepezil`, `Ruxolitinib` transparently disclosed) — independently re-executed live via [`scripts/reproduce_fda_holdout.py`](./scripts/reproduce_fda_holdout.py).
+- **External Zero-Shot Experimental Pharma Benchmark (`OpenADMET + ExpansionRx`, `N = 2,282`):** Untuned `GC-5/1.2` 2D physicochemical descriptors evaluated zero-shot against 2,282 real Expansion Therapeutics measurements (`RDKit cLogP vs LogD`: `rho = +0.5107`, `p = 5.19e-151`; `-TPSA vs log10(Caco-2 Papp)`: `rho = +0.4800`, `p = 7.69e-94`; `cLogP vs -log10(MPPB)`: `rho = +0.4899`; `cLogP vs log10(HLM CLint)`: `rho = +0.3585`; `ESOL vs log10(KSOL)`: `rho = +0.3544`; and transparently `cLogP vs log10(MLM CLint)`: `rho = +0.0330`, `p = 0.26`, null univariate signal).
+- **Live 2024–2026 FDA CDER Temporal Holdout (`N = 16`, Untuned `GC-5/1.2`):** Real newly approved 2024–2026 small molecules (PubChem-verified SMILES): `4` clean reversible oral passes (`Resmetirom`, `Inavolisib`, `Suzetrigine`, `Defactinib`), `2` intentional covalent kinase drugs (`Lazertinib`, `Tirabrutinib`), `5` conservative 2008-Brenk flags (`Vorasidenib`, `Danicopan`, `Xanomeline`, `Mavorixafor`, `Avutometinib`), `4` bRo5/CNS ceilings (`Revumenib`, `Tovorafenib`, `Taletrectinib`, `Zidesamtinib`), and `1` MC boundary (`Bezuclastinib`).
+- **Live Prospective Blind Challenge (`OpenADMET x Phare Bio`, ARPA-H `1AY2AX000057-01`):** Submitted `Verqalon-GC5-PhysML-Ensemble-v1.0` across all `2,789` blinded compounds on both live tracks (`5-fold Murcko scaffold CV`: regression `MA-RAE = 0.7782`, `PPB fu rho = 0.7781`; `hERG Tier MCC = 0.5298`, `Acc = 77.6%`) with pre-registered `SHA-256` commitments published at [verqalon.com/benchmarks](https://verqalon.com/benchmarks) (zero Phare Bio SMILES or rows redistributed).
+- **Zero Blind Vault IP Exposure:** Contains strictly public calibration benchmarks and open-science artifacts with zero overlap against private Verqalon Blind Vault (`BV-NDA`) assets. All 13 checksummed benchmark artifacts remain byte-for-byte immutable (`SHA256SUMS.txt`).
 
 ## Pre-Hardware Calibration Figure (`GC-5H`)
 
 ![Verqalon GC-5H Cryogenic CTE Drift, Stiff Radau 50 ms Shock Transient, and 500-Draw CNC Stack-Up Yield](./figures/fig4_gc5h_cryo_shock_mc.png)
 
-## Quickstart & Offline Reproduction
+## Quickstart & Independent Reproduction
 
 ```bash
 pip install rdkit scipy numpy datasets
@@ -43,8 +50,8 @@ python scripts/reproduce_gc5_controls.py
 # 3. Reproduce 4/4 Pre-Hardware GC-5H controls (Peterson Kt + CTE + 20-DOF FEA + Radau Shock ODE + 500x CNC MC)
 python scripts/reproduce_gc5h_hardware.py
 
-# 4. Verify 24-Drug External FDA Clinical Holdout (offline SHA-256 + live verqalon.com API check)
-python scripts/reproduce_fda_holdout.py --live
+# 4. Independently re-execute 24-Drug FDA Clinical Holdout live against verqalon.com (or local engine)
+python scripts/reproduce_fda_holdout.py --live-api
 ```
 
 ## License & Citation
@@ -53,13 +60,13 @@ python scripts/reproduce_fda_holdout.py --live
 - **Reproducible Verification Scripts:** [MIT License](https://opensource.org/licenses/MIT)
 
 ```bibtex
-@techreport{verqalon2026gc5,
-  title       = {Verqalon GC-5: A Deterministic Five-Gate Pre-Synthesis Computational Falsification Architecture and 15-DOI Calibration Suite},
-  author      = {{Verqalon Research \& Engineering}},
+@techreport{marfo2026verqalongc5,
+  title       = {Verqalon GC-5: A Deterministic Five-Gate Pre-Synthesis Computational Falsification Architecture and Calibration Suite},
+  author      = {Marfo, Jesse},
   institution = {Verqalon},
   year        = {2026},
   month       = {dec},
-  version     = {1.1.0},
+  version     = {2.1.0},
   doi         = {10.5281/zenodo.25309148},
   url         = {https://doi.org/10.5281/zenodo.25309148}
 }

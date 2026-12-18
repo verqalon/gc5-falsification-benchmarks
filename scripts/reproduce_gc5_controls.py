@@ -63,7 +63,7 @@ _REACTIVE_SMARTS: List[Tuple[str, str, Chem.Mol]] = [
         ("MICHAEL_ACCEPTOR_NITRILE", "Conjugated vinyl nitrile Michael acceptor", "[CX3]=[CX3]C#N"),
         ("MICHAEL_ACCEPTOR_SULFONE", "Vinyl sulfone electrophilic Michael acceptor", "[CX3]=[CX3]S(=O)(=O)"),
         ("QUINONE_REDOX", "Para/ortho-quinone redox cycler", "O=C1C=CC(=O)C=C1"),
-        ("CATECHOL_REDOX", "Ortho-catechol ortho-quinone precursor", "c1cc(O)c(O)cc1"),
+        ("CATECHOL_REDOX", "Ortho-catechol ortho-quinone precursor", "c1cc([OX2H])c([OX2H])cc1"),
         ("NITROAROMATIC", "Nitroaromatic nitroreductase reactive species liability", "[c][$([N+](=O)[O-]),$([N](=O)=O)]"),
         ("STRAINED_ELECTROPHILE", "Epoxide or aziridine alkylating electrophile", "[C;r3]1[O,N;r3][C;r3]1"),
         ("ACYL_SULFONYL_HALIDE", "Acyl or sulfonyl halide hydrolytic/covalent reactivity", "[C,S](=O)[Cl,Br,I]"),

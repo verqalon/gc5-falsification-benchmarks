@@ -2,14 +2,16 @@ cff-version: 1.2.0
 message: "If you use the Verqalon GC-5 15-DOI Calibration Suite, control dataset, or technical whitepaper, please cite this release."
 type: software
 title: "Verqalon GC-5: Deterministic Five-Gate Pre-Synthesis Computational Falsification Architecture and 15-DOI Calibration Suite"
-version: 1.1.0
+version: 2.1.0
 doi: 10.5281/zenodo.25309148
-date-released: 2026-12-16
+date-released: 2026-12-18
 license: CC-BY-4.0
 url: "https://doi.org/10.5281/zenodo.25309148"
 repository-code: "https://github.com/verqalon/gc5-falsification-benchmarks"
 authors:
-  - name: "Verqalon Research & Engineering"
+  - family-names: "Marfo"
+    given-names: "Jesse"
+    affiliation: "Verqalon"
     website: "https://verqalon.com"
 keywords:
   - computational falsification
