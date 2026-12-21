@@ -21,6 +21,20 @@
   - **Rapid 100-Candidate Pre-CRO / Pre-CNC Audit (`$999` one-time, 48h):** [Instant Checkout](https://buy.polar.sh/polar_cl_c2XBoEz7o2POnfAFmZ2q3EQpZkzP6q0tFW5gd4Wb7ig)
   - **Self-Serve `GC-5` / `GC-5H` REST API (`$49/mo` Explorer · `$299/mo` Lab):** [Explorer `$49/mo`](https://buy.polar.sh/polar_cl_9rFjDZNWMf8PewtSvuUK2I18C8kYpXF1NwgEH04PhIj) · [Lab `$299/mo`](https://buy.polar.sh/polar_cl_OVnmHLt5dBriSMim1j6hfOXwnWyqu8JJ4D9Dz3O7pjl)
 
+## Live 3D Atomistic Audit: Anthropic Claude Conjecture #292 (`Human ERFAD / FOXRED2`, `Q8IWF2`)
+
+- **Target:** Unclaimed [Claude Conjecture #292](https://conjectures.claude.com/genome-gazing/292) — Human ERFAD / FOXRED2 (`UniProt Q8IWF2`, `Pfam PF13738`), proposed human 6-bromotryptophan flavin brominase (`$120,000` Exploration Grant, rolling review Jan 2027).
+- **SHA-256 Audit Commitment:** `5f8f9a27705e3870247ef1b9e746aa4361553ee344eb94974f868c603628790b`
+- **Key Atomistic Findings (AlphaFold v6 + PDB `2VQ7` + `DarH` + `Thal 6H44`):**
+  - `1.32 Å` Cα RMSD across `471` core residues (`39.0%` identity) to obligate bacterial **peptidyl** Trp-brominase `DarH` (`A0A166ZN72`), sharing identical FAD Rossmann `GAGPAG` (`37–42`) and conserved NADPH `GRGNSA` (`220–225`), while lacking the canonical `PF04820` `WxWxIP` motif of free-Trp halogenase `Thal` (`PDB 6H44`).
+  - **Clinical CKD GWAS Trap:** `Ile336Met` (`rs146608926`, `P = 1e-16`) and `Val177Ile` (`rs9610522`) sit **`27.6 Å` and `23.5 Å` distal from FAD C4a** in the deeply buried hydrophobic core (`pLDDT > 98.2`, `CN = 22–24`) — folding/ERp90 stability mutants rather than active-site dead controls.
+  - **True Catalytic Shell Controls (`1.3–6.8 Å` from FAD C4a):** `His400`, `Gly401`, `Gln448`, `Trp99`, `Asp98`, `Arg96`. Zero-clash MMFF94s+LJ docking accommodates both free `L-Tryptophan` (`0.09 kcal/mol` strain, `C5/C6 5.1–6.1 Å` from C4a) and peptidyl `L-Trp-L-Tyr` (`0.96 kcal/mol` strain, `dG_eff -8.54 kcal/mol`).
+- **Open-Access Grant Starter Kit (`HTTP 200`, Zero Signup):**
+  - [300-DPI 3-Panel Structural Audit Figure (.png)](https://verqalon.com/samples/fig_erfad_292_structural_audit.png)
+  - [Signed 3D Audit JSON](https://verqalon.com/samples/conjecture_292_audit_results.json)
+  - [AlphaFold 3 Co-Folding JSON](https://verqalon.com/samples/Conjecture292_ERFAD_AlphaFold3.json) · [Boltz-2 YAML](https://verqalon.com/samples/Conjecture292_ERFAD_Boltz2.yaml) · [384-Well 2.5 nL Beckman Echo Plate (.csv)](https://verqalon.com/samples/Conjecture292_ERFAD_384Well_Echo_Assay.csv)
+- **Grant-Prep Fast-Track for Academic PIs:** [Order $49 Quick-Kill Audit (12h)](https://buy.polar.sh/polar_cl_9Qn02pXYtWmMAaynnUVAgFqVjt5DBGA6llkG42K9jfl) · [Order $299 Full Conjecture 3D Dossier (24h)](https://buy.polar.sh/polar_cl_CU6lo24NgbZXVz3zKZleqpWO8zTs6qKCkpUbR0iLl66) · [Budget $5,000 Computational Partner SOW](https://verqalon.com/audits)
+
 ## Scientific Scope & Validation Transparency
 
 - **Public `GC-5/1.2` (Ligand-Based Pre-Synthesis Triage, SMILES-only):** Evaluates bare SMILES without a target protein PDB structure. Gates **G1–G2** execute deterministic RDKit 2D/alert triage and seeded `ETKDGv3` + `MMFF94s` 310 K Boltzmann conformer strain physics; Gates **G3–G5** execute ligand-based physicochemical/Tanimoto off-target safety surrogates, stiff SciPy `Radau` compartmental PK/PD envelopes, and 500-draw coupled Gaussian Monte Carlo perturbation (`sigma = 0.45 kcal/mol`). Every JSON payload carries `methodology_scope` (`receptor_pdb_used: false`, `wet_lab_verified: false`).
