@@ -35,6 +35,11 @@
   - [AlphaFold 3 Co-Folding JSON](https://verqalon.com/samples/Conjecture292_ERFAD_AlphaFold3.json) · [Boltz-2 YAML](https://verqalon.com/samples/Conjecture292_ERFAD_Boltz2.yaml) · [384-Well 2.5 nL Beckman Echo Plate (.csv)](https://verqalon.com/samples/Conjecture292_ERFAD_384Well_Echo_Assay.csv)
 - **Grant-Prep Fast-Track for Academic PIs:** [Order $49 Quick-Kill Audit (12h)](https://buy.polar.sh/polar_cl_9Qn02pXYtWmMAaynnUVAgFqVjt5DBGA6llkG42K9jfl) · [Order $299 Full Conjecture 3D Dossier (24h)](https://buy.polar.sh/polar_cl_CU6lo24NgbZXVz3zKZleqpWO8zTs6qKCkpUbR0iLl66) · [Budget $5,000 Computational Partner SOW](https://verqalon.com/audits)
 
+### Live Benchmark Audit #2: Open Structural Dataset #4 (`A0A9X3MUZ0` / `D3EZZ0` vs `D3FAT5`)
+- **Reference:** [Conjecture #4](https://conjectures.claude.com/genome-gazing/4) · **SHA-256:** `b9b353bda68f1dcc30ff922cc6f645bc79a7d5c03883bfabc7481ad929ad67da`
+- **Summary:** Exact mass-formula verification (`-2.6 ppm`) and 3D `PDB 1H3N` pocket superposition comparing canonical `D3FAT5` against divergent paralogs `A0A9X3MUZ0` and `D3EZZ0` (`-3.03 kcal/mol` selectivity shift, zero steric clashes).
+- **Open Deliverables:** [300-DPI Figure (.png)](https://verqalon.com/samples/fig_conjecture4_23rd_aa_audit.png) · [Audit JSON](https://verqalon.com/samples/conjecture_4_audit_results.json) · [AlphaFold 3 JSON](https://verqalon.com/samples/Conjecture4_Solirubro_LeuRS_AlphaFold3.json) · [Boltz-2 YAML](https://verqalon.com/samples/Conjecture4_Solirubro_LeuRS_Boltz2.yaml) · [384-Well Echo CSV](https://verqalon.com/samples/Conjecture4_23rdAA_384Well_Echo_Assay.csv)
+
 ## Scientific Scope & Validation Transparency
 
 - **Public `GC-5/1.2` (Ligand-Based Pre-Synthesis Triage, SMILES-only):** Evaluates bare SMILES without a target protein PDB structure. Gates **G1–G2** execute deterministic RDKit 2D/alert triage and seeded `ETKDGv3` + `MMFF94s` 310 K Boltzmann conformer strain physics; Gates **G3–G5** execute ligand-based physicochemical/Tanimoto off-target safety surrogates, stiff SciPy `Radau` compartmental PK/PD envelopes, and 500-draw coupled Gaussian Monte Carlo perturbation (`sigma = 0.45 kcal/mol`). Every JSON payload carries `methodology_scope` (`receptor_pdb_used: false`, `wet_lab_verified: false`).
