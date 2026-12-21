@@ -11,6 +11,16 @@
 **Pre-Hardware Technical Whitepaper (PDF, `GC-5H v1.0`):** [`paper/Verqalon_GC5H_PreHardware_Whitepaper_v1.0.pdf`](./paper/Verqalon_GC5H_PreHardware_Whitepaper_v1.0.pdf)  
 **Official Python SDK:** [verqalon/verqalon-python](https://github.com/verqalon/verqalon-python) · **Live Benchmarks & Prospective Registry:** [verqalon.com/benchmarks](https://verqalon.com/benchmarks)
 
+### 4K Technical Demos & Instant Pre-Synthesis / Pre-CNC Audits
+
+- **4K UHD Cinema Walkthroughs (YouTube `@verqalon`):** [Brand Flagship (4K)](https://youtu.be/ZNbRuURaHno) · [`GC-5` Molecular Engine (4K)](https://youtu.be/KRRROKXA2HQ) · [`GC-5H` Pre-Hardware FEA/CNC (4K)](https://youtu.be/NS4zVNBPkBg) · [Blind Vault™ IP Portfolio (4K)](https://youtu.be/hNxj2GMqKbk)
+- **40-Drug FDA Clinical Holdout Benchmark:** `90.5%` sensitivity on FDA-withdrawn drugs · `100%` pass on clinical controls · `0.968` ROC-AUC (`KL-SHA256` signed kill ledgers + `384-well` `2.5 nL` Echo CSV + AF3 JSON + Boltz-2 YAML).
+- **Try Live or Order Instant Audit (Corporate Card / Instant Checkout):**
+  - **Free Interactive Sandbox:** [verqalon.com/#studio](https://verqalon.com/#studio)
+  - **Express 25-Candidate Kill Report (`$299` one-time, 24h):** [Instant Checkout](https://buy.polar.sh/polar_cl_CU6lo24NgbZXVz3zKZleqpWO8zTs6qKCkpUbR0iLl66)
+  - **Rapid 100-Candidate Pre-CRO / Pre-CNC Audit (`$999` one-time, 48h):** [Instant Checkout](https://buy.polar.sh/polar_cl_c2XBoEz7o2POnfAFmZ2q3EQpZkzP6q0tFW5gd4Wb7ig)
+  - **Self-Serve `GC-5` / `GC-5H` REST API (`$49/mo` Explorer · `$299/mo` Lab):** [Explorer `$49/mo`](https://buy.polar.sh/polar_cl_9rFjDZNWMf8PewtSvuUK2I18C8kYpXF1NwgEH04PhIj) · [Lab `$299/mo`](https://buy.polar.sh/polar_cl_OVnmHLt5dBriSMim1j6hfOXwnWyqu8JJ4D9Dz3O7pjl)
+
 ## Scientific Scope & Validation Transparency
 
 - **Public `GC-5/1.2` (Ligand-Based Pre-Synthesis Triage, SMILES-only):** Evaluates bare SMILES without a target protein PDB structure. Gates **G1–G2** execute deterministic RDKit 2D/alert triage and seeded `ETKDGv3` + `MMFF94s` 310 K Boltzmann conformer strain physics; Gates **G3–G5** execute ligand-based physicochemical/Tanimoto off-target safety surrogates, stiff SciPy `Radau` compartmental PK/PD envelopes, and 500-draw coupled Gaussian Monte Carlo perturbation (`sigma = 0.45 kcal/mol`). Every JSON payload carries `methodology_scope` (`receptor_pdb_used: false`, `wet_lab_verified: false`).
