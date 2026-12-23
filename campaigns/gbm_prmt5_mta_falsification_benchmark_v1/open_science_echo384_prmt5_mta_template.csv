@@ -1,0 +1,385 @@
+Dest_Well,Assay_Block,Compound_ID,Source_Stock_mM,Final_Conc_uM,Compound_Transfer_nL,DMSO_Backfill_nL,Total_DMSO_nL,Final_DMSO_Pct,Replicate,Notes
+A01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A02,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A03,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A04,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A05,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A06,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A07,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A08,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A09,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A10,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A11,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A12,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A13,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A14,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A15,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A16,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A17,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A18,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A19,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A20,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A21,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A22,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A23,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+A24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+B01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+B02,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,10.0,50.0,100.0,0.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B03,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,10.0,16.25,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B04,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,10.0,5.0,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B05,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,1.0,1.625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B06,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,1.0,0.5,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B07,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.1,0.1625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B08,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.1,0.05,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B09,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.01,0.01625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B10,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.01,0.005,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B11,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.01,0.00125,2.5,97.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+B12,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,10.0,50.0,100.0,0.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B13,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,10.0,16.25,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B14,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,10.0,5.0,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B15,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,1.0,1.625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B16,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,1.0,0.5,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B17,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.1,0.1625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B18,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.1,0.05,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B19,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.01,0.01625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B20,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.01,0.005,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B21,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_REF,0.01,0.00125,2.5,97.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+B22,PRMT5_MEP50_plus_25uM_MTA_Primary,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+B23,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+B24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+C01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+C02,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,10.0,50.0,100.0,0.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C03,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,10.0,16.25,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C04,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,10.0,5.0,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C05,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,1.0,1.625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C06,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,1.0,0.5,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C07,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.1,0.1625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C08,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.1,0.05,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C09,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.01,0.01625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C10,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.01,0.005,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C11,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.01,0.00125,2.5,97.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C12,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,10.0,50.0,100.0,0.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C13,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,10.0,16.25,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C14,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,10.0,5.0,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C15,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,1.0,1.625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C16,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,1.0,0.5,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C17,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.1,0.1625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C18,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.1,0.05,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C19,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.01,0.01625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C20,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.01,0.005,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C21,PRMT5_MEP50_plus_25uM_MTA_Primary,TNG908_REF,0.01,0.00125,2.5,97.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+C22,PRMT5_MEP50_plus_25uM_MTA_Primary,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+C23,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+C24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+D01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+D02,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,10.0,50.0,100.0,0.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D03,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,10.0,16.25,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D04,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,10.0,5.0,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D05,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,1.0,1.625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D06,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,1.0,0.5,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D07,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.1,0.1625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D08,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.1,0.05,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D09,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.01,0.01625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D10,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.01,0.005,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D11,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.01,0.00125,2.5,97.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+D12,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,10.0,50.0,100.0,0.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D13,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,10.0,16.25,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D14,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,10.0,5.0,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D15,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,1.0,1.625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D16,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,1.0,0.5,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D17,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.1,0.1625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D18,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.1,0.05,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D19,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.01,0.01625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D20,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.01,0.005,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D21,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_1,0.01,0.00125,2.5,97.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+D22,PRMT5_MEP50_plus_25uM_MTA_Primary,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+D23,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+D24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+E01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+E02,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,10.0,50.0,100.0,0.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E03,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,10.0,16.25,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E04,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,10.0,5.0,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E05,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,1.0,1.625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E06,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,1.0,0.5,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E07,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.1,0.1625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E08,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.1,0.05,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E09,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.01,0.01625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E10,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.01,0.005,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E11,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.01,0.00125,2.5,97.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+E12,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,10.0,50.0,100.0,0.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E13,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,10.0,16.25,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E14,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,10.0,5.0,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E15,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,1.0,1.625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E16,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,1.0,0.5,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E17,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.1,0.1625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E18,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.1,0.05,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E19,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.01,0.01625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E20,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.01,0.005,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E21,PRMT5_MEP50_plus_25uM_MTA_Primary,CONSORTIUM_TEST_CMPD_2,0.01,0.00125,2.5,97.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+E22,PRMT5_MEP50_plus_25uM_MTA_Primary,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+E23,PRMT5_MEP50_plus_25uM_MTA_Primary,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+E24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+F01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+F02,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,10.0,50.0,100.0,0.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F03,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,10.0,16.25,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F04,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,10.0,5.0,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F05,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,1.0,1.625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F06,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,1.0,0.5,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F07,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.1,0.1625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F08,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.1,0.05,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F09,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.01,0.01625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F10,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.01,0.005,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F11,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.01,0.00125,2.5,97.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+F12,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,10.0,50.0,100.0,0.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F13,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,10.0,16.25,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F14,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,10.0,5.0,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F15,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,1.0,1.625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F16,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,1.0,0.5,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F17,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.1,0.1625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F18,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.1,0.05,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F19,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.01,0.01625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F20,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.01,0.005,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F21,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_REF,0.01,0.00125,2.5,97.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+F22,PRMT5_MEP50_plus_25uM_SAM_Selectivity,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+F23,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+F24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+G01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+G02,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,10.0,50.0,100.0,0.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G03,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,10.0,16.25,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G04,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,10.0,5.0,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G05,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,1.0,1.625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G06,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,1.0,0.5,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G07,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.1,0.1625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G08,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.1,0.05,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G09,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.01,0.01625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G10,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.01,0.005,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G11,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.01,0.00125,2.5,97.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G12,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,10.0,50.0,100.0,0.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G13,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,10.0,16.25,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G14,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,10.0,5.0,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G15,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,1.0,1.625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G16,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,1.0,0.5,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G17,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.1,0.1625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G18,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.1,0.05,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G19,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.01,0.01625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G20,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.01,0.005,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G21,PRMT5_MEP50_plus_25uM_SAM_Selectivity,TNG908_REF,0.01,0.00125,2.5,97.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+G22,PRMT5_MEP50_plus_25uM_SAM_Selectivity,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+G23,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+G24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+H01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+H02,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,10.0,50.0,100.0,0.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H03,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,10.0,16.25,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H04,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,10.0,5.0,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H05,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,1.0,1.625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H06,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,1.0,0.5,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H07,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.1,0.1625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H08,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.1,0.05,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H09,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.01,0.01625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H10,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.01,0.005,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H11,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.01,0.00125,2.5,97.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+H12,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,10.0,50.0,100.0,0.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H13,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,10.0,16.25,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H14,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,10.0,5.0,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H15,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,1.0,1.625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H16,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,1.0,0.5,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H17,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.1,0.1625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H18,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.1,0.05,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H19,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.01,0.01625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H20,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.01,0.005,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H21,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_1,0.01,0.00125,2.5,97.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+H22,PRMT5_MEP50_plus_25uM_SAM_Selectivity,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+H23,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+H24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+I01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+I02,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,10.0,50.0,100.0,0.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I03,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,10.0,16.25,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I04,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,10.0,5.0,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I05,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,1.0,1.625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I06,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,1.0,0.5,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I07,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.1,0.1625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I08,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.1,0.05,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I09,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.01,0.01625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I10,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.01,0.005,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I11,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.01,0.00125,2.5,97.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+I12,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,10.0,50.0,100.0,0.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I13,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,10.0,16.25,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I14,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,10.0,5.0,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I15,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,1.0,1.625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I16,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,1.0,0.5,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I17,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.1,0.1625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I18,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.1,0.05,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I19,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.01,0.01625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I20,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.01,0.005,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I21,PRMT5_MEP50_plus_25uM_SAM_Selectivity,CONSORTIUM_TEST_CMPD_2,0.01,0.00125,2.5,97.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+I22,PRMT5_MEP50_plus_25uM_SAM_Selectivity,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+I23,PRMT5_MEP50_plus_25uM_SAM_Selectivity,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+I24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+J01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+J02,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,10.0,50.0,100.0,0.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J03,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,10.0,16.25,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J04,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,10.0,5.0,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J05,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,1.0,1.625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J06,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,1.0,0.5,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J07,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.1,0.1625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J08,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.1,0.05,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J09,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.01,0.01625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J10,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.01,0.005,10.0,90.0,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J11,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.01,0.00125,2.5,97.5,100.0,0.5,1,Public Clinical Reference (PRMT5*MTA positive control)
+J12,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,10.0,50.0,100.0,0.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J13,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,10.0,16.25,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J14,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,10.0,5.0,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J15,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,1.0,1.625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J16,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,1.0,0.5,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J17,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.1,0.1625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J18,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.1,0.05,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J19,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.01,0.01625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J20,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.01,0.005,10.0,90.0,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J21,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_REF,0.01,0.00125,2.5,97.5,100.0,0.5,2,Public Clinical Reference (PRMT5*MTA positive control)
+J22,Safety_CounterScreen_hERG_TLR8_HepG2,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+J23,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+J24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+K01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+K02,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,10.0,50.0,100.0,0.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K03,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,10.0,16.25,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K04,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,10.0,5.0,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K05,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,1.0,1.625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K06,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,1.0,0.5,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K07,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.1,0.1625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K08,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.1,0.05,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K09,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.01,0.01625,32.5,67.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K10,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.01,0.005,10.0,90.0,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K11,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.01,0.00125,2.5,97.5,100.0,0.5,1,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K12,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,10.0,50.0,100.0,0.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K13,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,10.0,16.25,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K14,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,10.0,5.0,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K15,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,1.0,1.625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K16,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,1.0,0.5,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K17,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.1,0.1625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K18,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.1,0.05,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K19,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.01,0.01625,32.5,67.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K20,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.01,0.005,10.0,90.0,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K21,Safety_CounterScreen_hERG_TLR8_HepG2,TNG908_REF,0.01,0.00125,2.5,97.5,100.0,0.5,2,Public Clinical Reference (Terminated GBM Ph2 benchmark)
+K22,Safety_CounterScreen_hERG_TLR8_HepG2,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+K23,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+K24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+L01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+L02,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,10.0,50.0,100.0,0.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L03,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,10.0,16.25,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L04,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,10.0,5.0,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L05,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,1.0,1.625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L06,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,1.0,0.5,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L07,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.1,0.1625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L08,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.1,0.05,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L09,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.01,0.01625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L10,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.01,0.005,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L11,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.01,0.00125,2.5,97.5,100.0,0.5,1,Open slot for partner/consortium test molecule #1
+L12,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,10.0,50.0,100.0,0.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L13,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,10.0,16.25,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L14,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,10.0,5.0,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L15,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,1.0,1.625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L16,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,1.0,0.5,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L17,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.1,0.1625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L18,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.1,0.05,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L19,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.01,0.01625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L20,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.01,0.005,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L21,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_1,0.01,0.00125,2.5,97.5,100.0,0.5,2,Open slot for partner/consortium test molecule #1
+L22,Safety_CounterScreen_hERG_TLR8_HepG2,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+L23,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+L24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+M01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+M02,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,10.0,50.0,100.0,0.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M03,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,10.0,16.25,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M04,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,10.0,5.0,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M05,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,1.0,1.625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M06,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,1.0,0.5,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M07,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.1,0.1625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M08,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.1,0.05,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M09,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.01,0.01625,32.5,67.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M10,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.01,0.005,10.0,90.0,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M11,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.01,0.00125,2.5,97.5,100.0,0.5,1,Open slot for partner/consortium test molecule #2
+M12,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,10.0,50.0,100.0,0.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M13,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,10.0,16.25,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M14,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,10.0,5.0,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M15,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,1.0,1.625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M16,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,1.0,0.5,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M17,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.1,0.1625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M18,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.1,0.05,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M19,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.01,0.01625,32.5,67.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M20,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.01,0.005,10.0,90.0,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M21,Safety_CounterScreen_hERG_TLR8_HepG2,CONSORTIUM_TEST_CMPD_2,0.01,0.00125,2.5,97.5,100.0,0.5,2,Open slot for partner/consortium test molecule #2
+M22,Safety_CounterScreen_hERG_TLR8_HepG2,DMSO_VEHICLE_NEG,0.0,0.0,0.0,100.0,100.0,0.5,1,0% inhibition negative vehicle control
+M23,Safety_CounterScreen_hERG_TLR8_HepG2,AMG_193_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,100% inhibition positive control
+M24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+N01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+N02,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,1,Z-prime negative vehicle control
+N03,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,2,Z-prime negative vehicle control
+N04,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,3,Z-prime negative vehicle control
+N05,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,4,Z-prime negative vehicle control
+N06,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,5,Z-prime negative vehicle control
+N07,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,6,Z-prime negative vehicle control
+N08,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,7,Z-prime negative vehicle control
+N09,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,8,Z-prime negative vehicle control
+N10,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,Z-prime positive PRMT5*MTA control
+N11,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,2,Z-prime positive PRMT5*MTA control
+N12,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,3,Z-prime positive PRMT5*MTA control
+N13,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,4,Z-prime positive PRMT5*MTA control
+N14,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,5,Z-prime positive PRMT5*MTA control
+N15,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,6,Z-prime positive PRMT5*MTA control
+N16,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,7,Z-prime positive PRMT5*MTA control
+N17,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,8,Z-prime positive PRMT5*MTA control
+N18,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,Human TLR8 agonist counter-screen control
+N19,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,2,Human TLR8 agonist counter-screen control
+N20,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,3,Human TLR8 agonist counter-screen control
+N21,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,4,Human TLR8 agonist counter-screen control
+N22,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,5,Human TLR8 agonist counter-screen control
+N23,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,6,Human TLR8 agonist counter-screen control
+N24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+O01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+O02,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,1,Z-prime negative vehicle control
+O03,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,2,Z-prime negative vehicle control
+O04,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,3,Z-prime negative vehicle control
+O05,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,4,Z-prime negative vehicle control
+O06,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,5,Z-prime negative vehicle control
+O07,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,6,Z-prime negative vehicle control
+O08,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,7,Z-prime negative vehicle control
+O09,Plate_QC_Controls,DMSO_VEHICLE_QC,0.0,0.0,0.0,100.0,100.0,0.5,8,Z-prime negative vehicle control
+O10,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,Z-prime positive PRMT5*MTA control
+O11,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,2,Z-prime positive PRMT5*MTA control
+O12,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,3,Z-prime positive PRMT5*MTA control
+O13,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,4,Z-prime positive PRMT5*MTA control
+O14,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,5,Z-prime positive PRMT5*MTA control
+O15,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,6,Z-prime positive PRMT5*MTA control
+O16,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,7,Z-prime positive PRMT5*MTA control
+O17,Plate_QC_Controls,AMG_193_QC_10uM,10.0,10.0,20.0,80.0,100.0,0.5,8,Z-prime positive PRMT5*MTA control
+O18,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,1,Human TLR8 agonist counter-screen control
+O19,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,2,Human TLR8 agonist counter-screen control
+O20,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,3,Human TLR8 agonist counter-screen control
+O21,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,4,Human TLR8 agonist counter-screen control
+O22,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,5,Human TLR8 agonist counter-screen control
+O23,Plate_QC_Controls,R848_TLR8_POS_10uM,10.0,10.0,20.0,80.0,100.0,0.5,6,Human TLR8 agonist counter-screen control
+O24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P01,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P02,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P03,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P04,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P05,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P06,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P07,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P08,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P09,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P10,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P11,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P12,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P13,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P14,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P15,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P16,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P17,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P18,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P19,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P20,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P21,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P22,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P23,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
+P24,Evaporation_Moat_PBS,BUFFER_MOAT,0.0,0.0,0.0,0.0,0.0,0.0,0,20 uL sterile PBS moat
